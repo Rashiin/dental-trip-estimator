@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Azulejo Dental | Tap your teeth, see the price</title>
+<meta name="description" content="Treatment cost and trip estimate for patients who travel for dental care. A demo with a fictional clinic.">
+<meta property="og:title" content="Tap your teeth, see the price">
+<meta property="og:description" content="Treatment cost and trip estimate for dental clinics with patients from abroad. Demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231d3f9c'/><path d='M9 8c3-2 5 0 7 0s4-2 7 0c3 3 0 8-1 11-1 4-2 6-3 6-2 0-1-6-3-6s-1 6-3 6c-1 0-2-2-3-6C9 16 6 11 9 8z' fill='white'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <b id="clinic"></b>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">English</button><button type="button" data-lang="es">Español</button></div>
+  <a id="get" href="mailto:farahanirashin@gmail.com?subject=Treatment%20estimator%20for%20our%20clinic"></a>
+</header>
+<main>
+  <section class="chart">
+    <h1 data-t="h1"></h1>
+    <p class="lead" data-t="lead"></p>
+    <div class="tools" id="tools" role="group"></div>
+    <p class="msg" id="msg" role="status"></p>
+    <svg id="mouth" viewBox="-43 -64 86 128" role="group"></svg>
+    <div class="tries"><span data-t="try"></span><button type="button" data-ex="3i-14i" data-t="ex1"></button><button type="button" data-ex="5v-6v-7v-8v-9v-10v-11v-12v" data-t="ex2"></button><button type="button" data-ex="ua" data-t="ex3"></button></div>
+  </section>
+  <section class="bill" id="bill">
+    <h2 data-t="est"></h2>
+    <div id="lines"></div>
+    <div id="sum" hidden>
+      <div class="travel">
+        <label><span data-t="flight"></span><span class="money">$<input id="flight" type="number" min="0" max="5000" step="10" inputmode="numeric"></span></label>
+        <label><span data-t="hotel"></span><span class="money">$<input id="hotel" type="number" min="0" max="1000" step="5" inputmode="numeric"></span></label>
+      </div>
+      <div id="trips"></div>
+      <div class="bars" id="bars"></div>
+      <p class="save" id="save"></p>
+      <form id="form">
+        <h2 data-t="send"></h2>
+        <label><span data-t="name"></span><input id="name" autocomplete="name" maxlength="60"></label>
+        <label><span data-t="when"></span><select id="month"></select></label>
+        <div class="bubble" id="bubble"></div>
+        <a class="wa" id="wa" target="_blank" rel="noopener" data-t="open"></a>
+        <p class="note" id="wanote"></p>
+      </form>
+      <div class="acts"><button type="button" id="copy" data-t="copy"></button><button type="button" id="clear" data-t="clear"></button></div>
+    </div>
+    <p class="note" data-t="note"></p>
+    <p class="note"><span data-t="by"></span> <a href="mailto:farahanirashin@gmail.com">Rashin Gholijani Farahani</a>.</p>
+  </section>
+</main>
+<a class="bar" id="bar" href="#bill" hidden></a>
+<script type="module" src="app.js"></script>
+</body>
+</html>
